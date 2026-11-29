@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Banner](https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0A0A0A,100:0F3D3E&text=%3C%20Desenvolvedor%20Full-Stack%20%2F%3E&fontColor=FFFFFF&fontSize=40&fontAlignY=38)
+<img src="./assets/banner.svg" alt="Desenvolvedor Full-Stack" width="100%">
 
 ![Visitas](https://komarev.com/ghpvc/?username=ViniciusL1ma&label=Visitas) ![Followers](https://img.shields.io/github/followers/ViniciusL1ma?label=Followers) ![Stars](https://img.shields.io/github/stars/ViniciusL1ma?label=Stars)
 
@@ -58,7 +58,7 @@ Oi, eu sou o Vinicius! Desenvolvedor de São Paulo e fundador da Lima.
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vin%C3%ADcius-ferreira-lima-715746286/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vinil1m4/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vitalvinixz/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/VINIL1M4)
 
 </div>
