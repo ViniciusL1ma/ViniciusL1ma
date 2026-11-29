@@ -50,6 +50,12 @@ Oi, eu sou o Vinicius! Desenvolvedor de São Paulo e fundador da Lima.
 |---|---|
 | **Lima.** | Software house: sites, CRMs, automações e consultoria em tecnologia |
 | **Limon Hub** | SaaS B2B de agentes de IA no WhatsApp para pequenas empresas |
+| **Lima Legal** | Assistente jurídico com IA sobre legislação brasileira *(em desenvolvimento)* |
+| **Conciliador** | App desktop que concilia extrato de cartão com comprovantes e classifica gastos |
+| **Teams Disparador** | App desktop em Python para envio de mensagens individuais à equipe no Teams |
+| **Conversor PDF → XLSX** | Converte extratos bancários em PDF para planilhas, em Python |
+| **AfiliaBot** | Bot de marketing de afiliados para Telegram e WhatsApp |
+| **Unlock English** | Produto digital com plano de estudos de inglês de 48 semanas |
 
 ![](https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0F3D3E,100:2E8B74)
 
