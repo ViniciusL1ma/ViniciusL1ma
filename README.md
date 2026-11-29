@@ -48,7 +48,6 @@ Oi, eu sou o Vinicius! Desenvolvedor de São Paulo e fundador da Lima.
 
 | Projeto | Descrição |
 |---|---|
-| **Lima.** | Software house: sites, CRMs, automações e consultoria em tecnologia |
 | **Limon Hub** | SaaS B2B de agentes de IA no WhatsApp para pequenas empresas |
 | **Lima Legal** | Assistente jurídico com IA sobre legislação brasileira *(em desenvolvimento)* |
 | **Conciliador** | App desktop que concilia extrato de cartão com comprovantes e classifica gastos |
